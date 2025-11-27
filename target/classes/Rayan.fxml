@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.LoginController"
+            prefWidth="900.0" prefHeight="550.0">
+
+    <center>
+        <VBox alignment="CENTER" spacing="18.0" BorderPane.alignment="CENTER">
+            <padding>
+                <Insets top="40" right="40" bottom="40" left="40"/>
+            </padding>
+
+            <!-- Title -->
+            <Label text="Login">
+                <font>
+                    <Font size="32.0"/>
+                </font>
+            </Label>
+
+            <!-- Subtitle -->
+            <Label text="Enter your email and password"/>
+
+            <!-- Form -->
+            <VBox spacing="10.0">
+                <children>
+                    <Label text="Email"/>
+                    <TextField fx:id="usernameField"
+                               promptText="rawey@mail.co"
+                               prefWidth="450"/>
+
+                    <Label text="Password"/>
+                    <PasswordField fx:id="passwordField"
+                                   prefWidth="450"/>
+                </children>
+            </VBox>
+
+            <!-- Login button -->
+            <Button text="Login"
+                    onAction="#handleLogin"
+                    prefWidth="170" prefHeight="45"/>
+
+            <!-- Error message -->
+            <Label fx:id="messageLabel"
+                   text=""
+                   visible="false"
+                   style="-fx-text-fill: red;"/>
+
+        </VBox>
+    </center>
+
+</BorderPane>
